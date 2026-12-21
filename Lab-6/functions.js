@@ -155,39 +155,46 @@
 
 
 function findMax(numbers){
-    let i = 0;
-    let max = 0;
-    while (i < numbers.length){
-        if (numbers[i] > max){
-            max = numbers[i];
+    if(Array.isArray(numbers)==false | numbers.length==0){
+        return "Not a Array";
+    }
+    else{
+        let i = 0;
+        let max = numbers[0];
+        while (i < numbers.length){
+            if (numbers[i] > max){
+                max = numbers[i];
+            };
+            i+=1;
         };
-        i+=1;
+        return max;
     };
-    return max
 };
 
 console.log(findMax([4, 19, 7, 12]));
+console.log(findMax(true));
+console.log(findMax("Crazy shit"));
 
 
 //?––––––––––––––––––––––––––––––––––––––––––––––––––––––––––
 
 
-function totalPrice(products){
-    let i = 0;
-    let sum = 0;
-    while (i < products.length){
-        sum += products[i]["price"];
-        i += 1;
-    };
-    return sum
-};
+// function totalPrice(products){
+//     let i = 0;
+//     let sum = 0;
+//     while (i < products.length){
+//         sum += products[i]["price"];
+//         i += 1;
+//     };
+//     return sum
+// };
 
-const products = [
-{ title: "Pen", price: 10 },
-{ title: "Notebook", price: 45 },
-{ title: "Bag", price: 500 }
-];
-console.log(totalPrice(products))
+// const products = [
+// { title: "Pen", price: 10 },
+// { title: "Notebook", price: 45 },
+// { title: "Bag", price: 500 }
+// ];
+// console.log(totalPrice(products))
 
 
 //?––––––––––––––––––––––––––––––––––––––––––––––––––––––––––
